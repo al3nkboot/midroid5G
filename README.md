@@ -4,8 +4,8 @@
 
 **موقع @midroid5G التقني بالعربية — مقالات ومقارنات وأدلة أجهزة وتطبيقات**
 
-[![X](https://img.shields.io/badge/X-%40midroid5G-black.svg)](https://x.com/midroid5G)
 [![PayPal](https://img.shields.io/badge/PayPal-Midroid5G-00457C?logo=paypal&logoColor=white)](https://paypal.me/Midroid5G)
+[![X](https://img.shields.io/badge/X-%40midroid5G-black.svg)](https://x.com/midroid5G)
 
 [عن الموقع](#عن-الموقع) · [المحتوى](#المحتوى) · [الدعم](#الدعم) · [English](#english)
 
